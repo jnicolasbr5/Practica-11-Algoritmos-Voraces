@@ -57,6 +57,9 @@ void point_set::compute_arc_vector(CyA::arc_vector &av) const
         }
  
         std::sort(av.begin(), av.end());
+
+        // Modificacion
+        std::reverse(av.begin(), av.end());
     }
 
 
